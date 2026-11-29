@@ -327,7 +327,7 @@
   </main>
 
   <footer>
-    © 2026 AL ARRAB UAE - جميع الحقوق محفوظة
+    ©️ 2026 AL ARRAB UAE - جميع الحقوق محفوظة
   </footer>
 
   <div class="fixed-whatsapp">
@@ -343,12 +343,12 @@
     </a>
   </div>
 
-  <!-- TikTok Contact Event: WhatsApp button clicks -->
+  <!-- TikTok InitiateCheckout Event -->
   <script>
   document.querySelectorAll('a[href*="wa.me"]').forEach(function(button) {
     button.addEventListener('click', function() {
       if (typeof ttq !== 'undefined') {
-        ttq.track('Contact');
+        ttq.track('InitiateCheckout');
       }
     });
   });
